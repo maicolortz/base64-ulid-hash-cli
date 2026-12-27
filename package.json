@@ -1,0 +1,35 @@
+{
+  "name": "base64-ulid-hash-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js (ESM) CLI for Base64/Base64url encoding, SHA-256/SHA-512/HMAC hashing via node:crypto, UUID v4, and Crockford Base32 ULID generation offline.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "base64-ulid-hash-cli": "bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "base64",
+    "base64url",
+    "ulid",
+    "uuid",
+    "sha256",
+    "hmac",
+    "crypto",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Maicol Ortiz / Universo MAO AI",
+  "license": "MIT",
+  "homepage": "https://tools.universomaoai.com/tools/base64-codec-mv3/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maicolortz/base64-ulid-hash-cli.git"
+  },
+  "dependencies": {}
+}
